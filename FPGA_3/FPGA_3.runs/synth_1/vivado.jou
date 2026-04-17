@@ -1,0 +1,13 @@
+#-----------------------------------------------------------
+# Vivado v2022.2 (64-bit)
+# SW Build 3671981 on Fri Oct 14 05:00:03 MDT 2022
+# IP Build 3669848 on Fri Oct 14 08:30:02 MDT 2022
+# Start of session at: Sat Dec 13 15:20:09 2025
+# Process ID: 4416
+# Current directory: C:/VAVADO/progs/FPGA_3/FPGA_3.runs/synth_1
+# Command line: vivado.exe -log top.vds -product Vivado -mode batch -messageDb vivado.pb -notrace -source top.tcl
+# Log file: C:/VAVADO/progs/FPGA_3/FPGA_3.runs/synth_1/top.vds
+# Journal file: C:/VAVADO/progs/FPGA_3/FPGA_3.runs/synth_1\vivado.jou
+# Running On: DESKTOP-AM8DE12, OS: Windows, CPU Frequency: 2496 MHz, CPU Physical cores: 2, Host memory: 16550 MB
+#-----------------------------------------------------------
+source top.tcl -notrace
